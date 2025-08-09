@@ -1,0 +1,55 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background: radial-gradient(circle,rgba(63, 94, 251, 1) 17%, rgba(252, 70, 107, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.continter{
+    background-color: rgb(247, 252, 252);
+    border-radius: 6px;
+    width: 400px;
+    text-align: center;
+
+}
+.heading{
+    background-color: rgb(61, 61, 68);
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    padding: 10px;
+    color: white;
+    margin-bottom: 10px;
+
+}
+
+
+.counter{
+    display: flex;
+    justify-content: center;
+}
+
+.clock{
+    background-color: rgb(190, 240, 239);
+    margin: 3px;
+    padding: 15px;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+button{
+    background-color: rgb(61, 61, 68);
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 5px;
+    margin-top: 1px;
+    margin-bottom: 10px;
+    color: white;
+}
